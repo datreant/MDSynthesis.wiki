@@ -2,4 +2,4 @@ MDSynthesis seeks to make it possible to perform data exploration in molecular d
 
 This wiki serves as the planning and roadmap nexus for the project. The [Issue Tracker](https://github.com/Becksteinlab/MDSynthesis/issues) is the space to file bug reports and enhancement requests, and it serves as a place for discussion of these things. The wiki is also a discussion point, but it gives an idea of where we are going. It also includes announcements, release notes, etc.
 
-For documentation on how to use MDSynthesis, see the docs at [ReadTheDocs](http://mdsynthesis.readthedocs.org/en/latest/). If you have any questions, email [David Dotson](mailto:dotsdl@gmail.com).
+For documentation on how to use MDSynthesis, see the docs at [ReadTheDocs](http://mdsynthesis.readthedocs.org/en/latest/). If you have any questions, email [David Dotson](mailto:dotsdl@gmail.com) until we have a proper mailing list.
