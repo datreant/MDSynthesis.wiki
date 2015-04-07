@@ -1,4 +1,4 @@
-We hope to have releases every few months leading up to a 1.0 release by mid-2016. Until then, file formats may change and APIs may break, but as new things are introduced in releases changes to these will be handled with care.
+We hope to have releases every few months leading up to a 1.0 release by mid-2016. Until then, file schema may change and APIs may break, but as new things are introduced changes will be handled with care. Changes will also be documented in the release notes on this wiki.
 
 # 0.5.0
 The first release should come before the end of April 2015. This will include:
