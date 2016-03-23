@@ -1,8 +1,1 @@
-MDSynthesis seeks to make it possible to perform data exploration in molecular dynamics work. This project started in 2013 as I became overwhelmed by the number and variety of simulation trajectories I was trying to draw meaningful information from, and this problem was compounded by the data volume (terabytes) I was dealing with. This isn't much to some people, but given the variability of molecular dynamics data it makes for a challenging problem.
-
-This wiki serves as the planning and roadmap nexus for the project. The [Issue Tracker](https://github.com/Becksteinlab/MDSynthesis/issues) is the space to file bug reports and enhancement requests, and it serves as a place for discussion of these things. The wiki is also a discussion point, but it gives an idea of where we are going. It also includes announcements, release notes, etc.
-
-For documentation on how to use MDSynthesis, see the docs at [ReadTheDocs](http://mdsynthesis.readthedocs.org/en/latest/). If you have any questions, don't hesitate to ask on our [mailing list](https://groups.google.com/forum/#!forum/mdsynthesis).
-
-## For developers
-MDSynthesis follows the [development model outlined by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/), with the [develop](https://github.com/Becksteinlab/MDSynthesis/tree/develop) branch being the unstable focal point for development. The [master](https://github.com/Becksteinlab/MDSynthesis/tree/master) branch merges from the develop branch only when all tests are passing, and usually only before a release. In general, master should be usable at all times, while develop may be broken at any particular moment.
+ 
